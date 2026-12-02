@@ -1,0 +1,18 @@
+REST API -JSON
+
+GET/api/users-list all users
+
+Dynamic Path Prameters:
+GET/api/user/1 - get the user with id1
+GET/api/user/2 - get user with id 2
+GET/api/user/:id(: indicates dynamic/variable).
+
+POST/api/users - create new user
+PATCH/api/users/1 - edit the user with id 1
+DELETE/api/users/1 - delete user with id 1
+
+as we dont have the data(user and id for now so we are going to hardcode it using a website mockaro.com)
+
+agr /api/user hai mtlb vo json format m return krega else agr sirf method/user hai to vo html return krega
+/api/user is hybrid server good practice is giving json response.
+/user is only browser .
